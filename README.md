@@ -1,6 +1,6 @@
 # Jorge Neves
 
-Engenheiro de Dados / Analytics Engineer, atuando remotamente de Caratinga, MG. Construo pipelines ELT em produção e lakehouses com foco em qualidade de dados, idempotência e modelagem dimensional. Trago mais de 10 anos de mercado financeiro — experiência que virou desconfiança saudável de número sem contexto.
+Engenheiro de Dados / Analytics Engineer, atuando remotamente de Caratinga, MG. Construo pipelines ELT em produção e lakehouses com foco em qualidade de dados, idempotência e modelagem dimensional. Na Faculdade IBRA, estruturei do zero a área de dados da instituição. Antes, a empresa não tinha dados para decidir; hoje, a diretoria decide com os indicadores financeiros que entrego diariamente. Trabalho com spec antes de código: cada decisão sustentada por número medido na fonte, conferências automáticas em cada camada e critério de aceite verificável. Trago mais de 10 anos de mercado financeiro, experiência que virou desconfiança saudável de número sem contexto.
 
 ## O que eu faço
 
